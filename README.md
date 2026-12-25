@@ -12,7 +12,7 @@ for an introduction.
 
 # How to contribute
 
-Thanks for your interest in Twinagle, we're welcome your contributions!
+Thanks for your interest in Twinagle, we welcome your contributions!
 For larger changes, please open an issue to discuss them before spending lots of time implementing things.
 For small changes, hack away and submit a pull request.
 
